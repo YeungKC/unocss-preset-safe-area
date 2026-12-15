@@ -52,5 +52,10 @@
     "@unocss/core": "^0.62.0",
     "@unocss/preset-mini": "^0.62.0"
   },
-  "dependencies": {}
+  "dependencies": {},
+  "pnpm": {
+    "overrides": {
+      "vite": "^6.4.6"
+    }
+  }
 }
